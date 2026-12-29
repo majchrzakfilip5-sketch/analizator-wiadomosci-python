@@ -18,7 +18,6 @@
     <div class="hero__text">
     <h1>AI czyta wiadomości od klientów i&nbsp;mówi, <em>co poprawić w&nbsp;produktach</em></h1>
     <p>Poniżej są produkty przykładowego sklepu. Przy każdym widzisz, dlaczego klienci piszą i&nbsp;co zmienić, żeby pytań i&nbsp;reklamacji było mniej.</p>
-    <a class="hero__jump" href="#dodaj">Dodaj własną wiadomość</a>
     </div>
     <div class="scene" aria-hidden="true">
       <div class="offer">
@@ -44,58 +43,6 @@
   </div></header>
 
   <main class="layout">
-    <section class="list" aria-labelledby="lista">
-      <h2 id="lista" class="sr-only">Produkty</h2>
-      <p class="legend"><span class="legend__complaint">Reklamacje</span> <span class="legend__question">Pytania</span></p>
-      <div class="list__head" aria-hidden="true">
-        <span class="list__product">Produkt</span>
-        <span>Dlaczego klienci piszą</span>
-        <span>Co poprawić {{ ai_tag("Rada AI") }}</span>
-      </div>
-
-      <div data-region="produkty">
-        {% for item in reports %}
-        <article class="product{{ ' product--updated' if result and item.product.id == product_id }}" id="p-{{ item.product.id }}">
-          <div class="product__who">
-            <h3>{{ item.product.name }}</h3>
-            <p>{{ messages_word(item.total) }}, <br>w tym {{ complaints_word(item.complaints) }}</p>
-          </div>
-
-          <ul class="reasons">
-            {% for bar in item.bars %}
-            <li class="reason{{ ' reason--main' if bar.is_main }}{{ ' reason--complaint' if bar.is_complaint }}">
-              <span class="reason__label">{{ bar.label }}</span>
-              <span class="reason__track"><span style="width: {{ bar.width|round(1) }}%"></span></span>
-              <span class="reason__count">{{ bar.count }}</span>
-            </li>
-            {% endfor %}
-          </ul>
-
-          <div class="product__fix">
-            <p class="product__fix-label">Co poprawić {{ ai_tag("Rada AI") }}</p>
-            {% if item.changed %}<span class="tag">Nowa rada</span>{% endif %}
-            <h4>{{ item.advice.headline }}</h4>
-            <p>{{ item.advice.text }}</p>
-          </div>
-
-          <details id="d-{{ item.product.id }}">
-            <summary>Pokaż wiadomości</summary>
-            <div class="more">
-              <ul>
-                {% for message in item.messages|reverse %}
-                <li>
-                  <span class="more__cause">{{ cause_labels[message.cause] }}{{ ", dodana przez Ciebie" if message.added }}</span>
-                  {{ message.text }}
-                </li>
-                {% endfor %}
-              </ul>
-            </div>
-          </details>
-        </article>
-        {% endfor %}
-      </div>
-    </section>
-
     <aside class="panel" id="dodaj" aria-labelledby="dodaj-tytul">
       <h2 id="dodaj-tytul">Dodaj wiadomość od klienta</h2>
       <p class="panel__intro">{{ ai_tag() }} przeczyta ją i&nbsp;napisze, dlaczego klient pisze i&nbsp;co poprawić.</p>
@@ -150,6 +97,58 @@
         {% if added %}<button class="link" form="form" name="akcja" value="reset" formnovalidate>Usuń dodane wiadomości</button>{% endif %}
       </div>
     </aside>
+
+    <section class="list" aria-labelledby="lista">
+      <h2 id="lista" class="sr-only">Produkty</h2>
+      <p class="legend"><span class="legend__complaint">Reklamacje</span> <span class="legend__question">Pytania</span></p>
+      <div class="list__head" aria-hidden="true">
+        <span class="list__product">Produkt</span>
+        <span>Dlaczego klienci piszą</span>
+        <span>Co poprawić {{ ai_tag("Rada AI") }}</span>
+      </div>
+
+      <div data-region="produkty">
+        {% for item in reports %}
+        <article class="product{{ ' product--updated' if result and item.product.id == product_id }}" id="p-{{ item.product.id }}">
+          <div class="product__who">
+            <h3>{{ item.product.name }}</h3>
+            <p>{{ messages_word(item.total) }}, <br>w tym {{ complaints_word(item.complaints) }}</p>
+          </div>
+
+          <ul class="reasons">
+            {% for bar in item.bars %}
+            <li class="reason{{ ' reason--main' if bar.is_main }}{{ ' reason--complaint' if bar.is_complaint }}">
+              <span class="reason__label">{{ bar.label }}</span>
+              <span class="reason__track"><span style="width: {{ bar.width|round(1) }}%"></span></span>
+              <span class="reason__count">{{ bar.count }}</span>
+            </li>
+            {% endfor %}
+          </ul>
+
+          <div class="product__fix">
+            <p class="product__fix-label">Co poprawić {{ ai_tag("Rada AI") }}</p>
+            {% if item.changed %}<span class="tag">Nowa rada</span>{% endif %}
+            <h4>{{ item.advice.headline }}</h4>
+            <p>{{ item.advice.text }}</p>
+          </div>
+
+          <details id="d-{{ item.product.id }}">
+            <summary>Pokaż wiadomości</summary>
+            <div class="more">
+              <ul>
+                {% for message in item.messages|reverse %}
+                <li>
+                  <span class="more__cause">{{ cause_labels[message.cause] }}{{ ", dodana przez Ciebie" if message.added }}</span>
+                  {{ message.text }}
+                </li>
+                {% endfor %}
+              </ul>
+            </div>
+          </details>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
