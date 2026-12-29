@@ -1,0 +1,1299 @@
+{
+  "provider": "demo-marketplace",
+  "api_version": "1.0",
+  "generated_at": "2026-12-02T09:00:00.000Z",
+  "page": {
+    "number": 1,
+    "size": 72,
+    "total_items": 72,
+    "total_pages": 1
+  },
+  "catalog": [
+    {
+      "sku": "KRT-NORD-01",
+      "title": "Kurtka męska Nordica",
+      "department": "odziez"
+    },
+    {
+      "sku": "SPD-RIV-02",
+      "title": "Jeansy Rivet Slim",
+      "department": "odziez"
+    },
+    {
+      "sku": "SWT-LAN-03",
+      "title": "Sweter wełniany Lanova",
+      "department": "odziez"
+    },
+    {
+      "sku": "BUT-VRT-04",
+      "title": "Buty trekkingowe Vertex",
+      "department": "odziez"
+    },
+    {
+      "sku": "SUK-MIL-05",
+      "title": "Sukienka Mila",
+      "department": "odziez"
+    },
+    {
+      "sku": "KSZ-OXF-06",
+      "title": "Koszula Oxford Basic",
+      "department": "odziez"
+    },
+    {
+      "sku": "SLU-AUR-07",
+      "title": "Słuchawki bezprzewodowe Aurio X2",
+      "department": "elektronika"
+    },
+    {
+      "sku": "LAD-PWC-08",
+      "title": "Ładowarka GaN 65W PowerCube",
+      "department": "elektronika"
+    },
+    {
+      "sku": "MON-VIS-09",
+      "title": "Monitor 27 cali Visio QHD",
+      "department": "elektronika"
+    },
+    {
+      "sku": "PWB-VOL-10",
+      "title": "Powerbank Volta 20000",
+      "department": "elektronika"
+    },
+    {
+      "sku": "SMW-PLS-11",
+      "title": "Smartwatch Pulsar S3",
+      "department": "elektronika"
+    },
+    {
+      "sku": "LMP-LUM-12",
+      "title": "Lampka biurkowa Lumen Arc",
+      "department": "elektronika"
+    }
+  ],
+  "data": [
+    {
+      "message_id": "MSG-2026-0002",
+      "created_at": "2026-09-04T20:22:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KSZ-OXF-06",
+        "title": "Koszula Oxford Basic",
+        "department": "odziez"
+      },
+      "body": "Czy koszula się zbiega po praniu? Pytam, bo rozmiar L leży dobrze bez zapasu.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0007",
+      "created_at": "2026-09-07T11:53:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "MON-VIS-09",
+        "title": "Monitor 27 cali Visio QHD",
+        "department": "elektronika"
+      },
+      "body": "Paczka dotarła bez narożników ochronnych, ekran ma rysę przez całą szerokość.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0008",
+      "created_at": "2026-09-07T12:15:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KSZ-OXF-06",
+        "title": "Koszula Oxford Basic",
+        "department": "odziez"
+      },
+      "body": "Czy koszula jest skrojona prosto czy taliowana? Przy obwodzie klatki 104 cm nie wiem, co wybrać.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.9,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0011",
+      "created_at": "2026-09-08T07:36:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SUK-MIL-05",
+        "title": "Sukienka Mila",
+        "department": "odziez"
+      },
+      "body": "Przesyłka ma status w drodze od pięciu dni bez zmiany lokalizacji.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0018",
+      "created_at": "2026-09-10T17:30:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SMW-PLS-11",
+        "title": "Smartwatch Pulsar S3",
+        "department": "elektronika"
+      },
+      "body": "Czy zegarek działa z Androidem 12? Aplikacja w sklepie pisze o wersji 10 i nowszej.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.85,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0020",
+      "created_at": "2026-09-11T11:56:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SPD-RIV-02",
+        "title": "Jeansy Rivet Slim",
+        "department": "odziez"
+      },
+      "body": "Guzik odpadł przy pierwszym użyciu. Chcę zgłosić reklamację.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.83,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0023",
+      "created_at": "2026-09-11T16:31:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "KRT-NORD-01",
+        "title": "Kurtka męska Nordica",
+        "department": "odziez"
+      },
+      "body": "Materiał przemaka przy dłuższym deszczu, choć opis mówi o wodoodporności.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0026",
+      "created_at": "2026-09-13T07:55:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SWT-LAN-03",
+        "title": "Sweter wełniany Lanova",
+        "department": "odziez"
+      },
+      "body": "Ile centymetrów ma szerokość w klatce w rozmiarze L? Wełna często się rozciąga, więc nie wiem, co wybrać.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.96,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0031",
+      "created_at": "2026-09-15T13:56:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SLU-AUR-07",
+        "title": "Słuchawki bezprzewodowe Aurio X2",
+        "department": "elektronika"
+      },
+      "body": "Paczka wyglądała dobrze z zewnątrz, ale w środku nie było żadnego wypełnienia i etui ma pęknięcie.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0032",
+      "created_at": "2026-09-16T09:41:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "MON-VIS-09",
+        "title": "Monitor 27 cali Visio QHD",
+        "department": "elektronika"
+      },
+      "body": "Monitor migocze przy 60 Hz przez HDMI. Zmiana kabla nie pomogła.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.91,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0039",
+      "created_at": "2026-09-19T07:19:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SMW-PLS-11",
+        "title": "Smartwatch Pulsar S3",
+        "department": "elektronika"
+      },
+      "body": "Po dwóch tygodniach ekran przestał reagować na dotyk w górnej części.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0040",
+      "created_at": "2026-09-19T15:08:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "PWB-VOL-10",
+        "title": "Powerbank Volta 20000",
+        "department": "elektronika"
+      },
+      "body": "Kiedy dostanę numer do śledzenia? Status jest wysłane od wczoraj.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0041",
+      "created_at": "2026-09-20T12:56:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "MON-VIS-09",
+        "title": "Monitor 27 cali Visio QHD",
+        "department": "elektronika"
+      },
+      "body": "Jaka jest częstotliwość odświeżania przy rozdzielczości QHD? W opisie jest tylko przekątna 27 cali.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0042",
+      "created_at": "2026-09-22T14:47:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "MON-VIS-09",
+        "title": "Monitor 27 cali Visio QHD",
+        "department": "elektronika"
+      },
+      "body": "Czy monitor ma port USB-C z zasilaniem laptopa? Jeśli tak, to ile watów?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.96,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0043",
+      "created_at": "2026-09-23T14:42:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SLU-AUR-07",
+        "title": "Słuchawki bezprzewodowe Aurio X2",
+        "department": "elektronika"
+      },
+      "body": "Pudełko dotarło załamane w dwóch rogach, etui ma pęknięcie na zawiasie. Proszę o wymianę.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0044",
+      "created_at": "2026-09-23T19:29:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "KSZ-OXF-06",
+        "title": "Koszula Oxford Basic",
+        "department": "odziez"
+      },
+      "body": "Dostawa miała być w dwa dni, a mija szósty. Proszę o aktualny status.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0047",
+      "created_at": "2026-09-24T20:39:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SLU-AUR-07",
+        "title": "Słuchawki bezprzewodowe Aurio X2",
+        "department": "elektronika"
+      },
+      "body": "Lewa słuchawka cichnie po kilku minutach. Reset nie pomaga.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.9,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0048",
+      "created_at": "2026-09-25T08:30:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SPD-RIV-02",
+        "title": "Jeansy Rivet Slim",
+        "department": "odziez"
+      },
+      "body": "Dostałem rozmiar 32 i leży jak 30. Czy w tej serii numeracja jest zaniżona?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0049",
+      "created_at": "2026-09-26T12:31:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SMW-PLS-11",
+        "title": "Smartwatch Pulsar S3",
+        "department": "elektronika"
+      },
+      "body": "Dostawa była zapowiedziana na dzisiaj rano, nikt nie przyjechał.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.99,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0051",
+      "created_at": "2026-09-28T11:16:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "LMP-LUM-12",
+        "title": "Lampka biurkowa Lumen Arc",
+        "department": "elektronika"
+      },
+      "body": "Minęło pięć dni roboczych i nic się nie zmieniło w statusie. Co dalej?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0054",
+      "created_at": "2026-09-30T15:23:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "BUT-VRT-04",
+        "title": "Buty trekkingowe Vertex",
+        "department": "odziez"
+      },
+      "body": "Syn ma 41 w półbutach, ale w trekkingach zwykle 42. Co polecacie w tym modelu?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0060",
+      "created_at": "2026-10-03T16:03:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SUK-MIL-05",
+        "title": "Sukienka Mila",
+        "department": "odziez"
+      },
+      "body": "Zamek na plecach zaciął się przy pierwszym przymierzeniu.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.88,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0061",
+      "created_at": "2026-10-04T09:37:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "LMP-LUM-12",
+        "title": "Lampka biurkowa Lumen Arc",
+        "department": "elektronika"
+      },
+      "body": "Jaką temperaturę barwową mają poszczególne tryby? W opisie są tylko nazwy trybów.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0062",
+      "created_at": "2026-10-04T10:43:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SPD-RIV-02",
+        "title": "Jeansy Rivet Slim",
+        "department": "odziez"
+      },
+      "body": "Czy mogę prosić o numer listu przewozowego? Status zamówienia od dwóch dni jest bez zmian.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.96,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0063",
+      "created_at": "2026-10-04T15:29:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "MON-VIS-09",
+        "title": "Monitor 27 cali Visio QHD",
+        "department": "elektronika"
+      },
+      "body": "Na matrycy jest pęknięcie od narożnika, pudełko było załamane w tym samym miejscu.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.96,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0064",
+      "created_at": "2026-10-04T18:05:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SLU-AUR-07",
+        "title": "Słuchawki bezprzewodowe Aurio X2",
+        "department": "elektronika"
+      },
+      "body": "Paczka przyszła w kopercie bąbelkowej i etui było zgniecione. Jedna słuchawka nie trzyma się w gniazdku.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0066",
+      "created_at": "2026-10-06T11:46:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SMW-PLS-11",
+        "title": "Smartwatch Pulsar S3",
+        "department": "elektronika"
+      },
+      "body": "Zegarek rozłącza się z telefonem kilka razy dziennie.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0068",
+      "created_at": "2026-10-07T08:16:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "BUT-VRT-04",
+        "title": "Buty trekkingowe Vertex",
+        "department": "odziez"
+      },
+      "body": "Membrana przecieka po godzinie w mokrej trawie, a opis mówi o wodoodporności.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0069",
+      "created_at": "2026-10-07T09:19:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "KSZ-OXF-06",
+        "title": "Koszula Oxford Basic",
+        "department": "odziez"
+      },
+      "body": "Guzik przy kołnierzu odpadł po pierwszym praniu.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.84,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0071",
+      "created_at": "2026-10-07T14:10:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "LAD-PWC-08",
+        "title": "Ładowarka GaN 65W PowerCube",
+        "department": "elektronika"
+      },
+      "body": "Ładowarka grzeje się bardzo mocno przy 65 W i wyłącza po kilku minutach.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0073",
+      "created_at": "2026-10-09T09:20:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KRT-NORD-01",
+        "title": "Kurtka męska Nordica",
+        "department": "odziez"
+      },
+      "body": "Mam 178 cm wzrostu i 96 cm w klatce. Tabela pokazuje tylko obwód klatki, więc nie wiem czy brać L czy XL. Jaka jest długość rękawa w L?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0078",
+      "created_at": "2026-10-14T15:37:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "PWB-VOL-10",
+        "title": "Powerbank Volta 20000",
+        "department": "elektronika"
+      },
+      "body": "Jaką moc wyjściową ma port USB-C? Chcę ładować tablet.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.88,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0079",
+      "created_at": "2026-10-14T18:01:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "LMP-LUM-12",
+        "title": "Lampka biurkowa Lumen Arc",
+        "department": "elektronika"
+      },
+      "body": "Podstawa jest wgnieciona, karton miał dziurę w tym samym miejscu.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0080",
+      "created_at": "2026-10-15T11:13:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SMW-PLS-11",
+        "title": "Smartwatch Pulsar S3",
+        "department": "elektronika"
+      },
+      "body": "Czy powiadomienia z komunikatorów można czytać na ekranie, czy widać tylko ikonę?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.86,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0083",
+      "created_at": "2026-10-16T10:57:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SWT-LAN-03",
+        "title": "Sweter wełniany Lanova",
+        "department": "odziez"
+      },
+      "body": "Sweter mechuje się tak mocno, że po tygodniu wygląda na stary. Czy to normalne dla tego splotu?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.86,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0087",
+      "created_at": "2026-10-16T19:59:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "BUT-VRT-04",
+        "title": "Buty trekkingowe Vertex",
+        "department": "odziez"
+      },
+      "body": "Dostałem powiadomienie o dostawie, ale paczki nie było pod drzwiami ani u sąsiada.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0092",
+      "created_at": "2026-10-20T07:59:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SUK-MIL-05",
+        "title": "Sukienka Mila",
+        "department": "odziez"
+      },
+      "body": "Przy wzroście 165 cm sukienka będzie przed kolano czy za? W opisie nie ma długości.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.89,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0095",
+      "created_at": "2026-10-21T11:42:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KSZ-OXF-06",
+        "title": "Koszula Oxford Basic",
+        "department": "odziez"
+      },
+      "body": "Przesyłka utknęła w sortowni od trzech dni. Możecie sprawdzić u przewoźnika?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0101",
+      "created_at": "2026-10-26T10:58:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KSZ-OXF-06",
+        "title": "Koszula Oxford Basic",
+        "department": "odziez"
+      },
+      "body": "Możecie podać wymiary płaskie dla każdego rozmiaru? Chcę porównać z koszulą, którą mam.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.91,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0102",
+      "created_at": "2026-10-27T07:05:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SPD-RIV-02",
+        "title": "Jeansy Rivet Slim",
+        "department": "odziez"
+      },
+      "body": "Szew na wewnętrznej stronie nogawki puścił po tygodniu noszenia.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.89,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0103",
+      "created_at": "2026-10-28T13:22:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "LAD-PWC-08",
+        "title": "Ładowarka GaN 65W PowerCube",
+        "department": "elektronika"
+      },
+      "body": "Mam laptopa 14 cali z 2023 roku. Czy jest lista potwierdzonych modeli, z którymi ta ładowarka działa?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0104",
+      "created_at": "2026-10-28T18:17:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SLU-AUR-07",
+        "title": "Słuchawki bezprzewodowe Aurio X2",
+        "department": "elektronika"
+      },
+      "body": "Jaką wersję Bluetooth mają te słuchawki? W opisie nie ma tej informacji.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.88,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0106",
+      "created_at": "2026-10-29T11:57:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "MON-VIS-09",
+        "title": "Monitor 27 cali Visio QHD",
+        "department": "elektronika"
+      },
+      "body": "Monitor przyszedł w oryginalnym pudełku bez dodatkowego kartonu. Róg obudowy jest wgnieciony.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.91,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0110",
+      "created_at": "2026-10-30T12:13:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "LAD-PWC-08",
+        "title": "Ładowarka GaN 65W PowerCube",
+        "department": "elektronika"
+      },
+      "body": "Po dwóch tygodniach port USB-C przestał ładować. Zgłaszam reklamację.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.89,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0112",
+      "created_at": "2026-10-30T18:52:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "LAD-PWC-08",
+        "title": "Ładowarka GaN 65W PowerCube",
+        "department": "elektronika"
+      },
+      "body": "Ładowarka dojechała z odgiętym bolcem. Paczka miała wyraźne ślady uderzenia.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.96,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0114",
+      "created_at": "2026-10-31T08:28:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "KRT-NORD-01",
+        "title": "Kurtka męska Nordica",
+        "department": "odziez"
+      },
+      "body": "Zamówienie miało być wysłane w 24 godziny, minęły trzy dni.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0119",
+      "created_at": "2026-11-01T13:48:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SWT-LAN-03",
+        "title": "Sweter wełniany Lanova",
+        "department": "odziez"
+      },
+      "body": "Czy rozmiar XL jest tylko szerszy, czy też dłuższy w tułowiu?",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.91,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0121",
+      "created_at": "2026-11-01T15:29:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SUK-MIL-05",
+        "title": "Sukienka Mila",
+        "department": "odziez"
+      },
+      "body": "Jakie wymiary ma modelka ze zdjęć i w jakim rozmiarze jest sfotografowana?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.88,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0127",
+      "created_at": "2026-11-03T20:42:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SWT-LAN-03",
+        "title": "Sweter wełniany Lanova",
+        "department": "odziez"
+      },
+      "body": "Śledzenie pokazuje dostarczono, ale nic nie dostałam. Proszę o wyjaśnienie.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "status_przesylki",
+        "confidence": 0.96,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0128",
+      "created_at": "2026-11-04T08:29:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "LMP-LUM-12",
+        "title": "Lampka biurkowa Lumen Arc",
+        "department": "elektronika"
+      },
+      "body": "Lampka przyszła ze złamanym ramieniem, pudełko było załamane.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "uszkodzenie_transport",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0129",
+      "created_at": "2026-11-04T08:44:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KRT-NORD-01",
+        "title": "Kurtka męska Nordica",
+        "department": "odziez"
+      },
+      "body": "Zamówiłem rozmiar M według tabeli i rękawy są krótsze o dobre 5 cm. Czy w L rękaw jest dłuższy, czy tylko szerzej w barkach?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.91,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0130",
+      "created_at": "2026-11-04T19:02:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "LMP-LUM-12",
+        "title": "Lampka biurkowa Lumen Arc",
+        "department": "elektronika"
+      },
+      "body": "Jakie wymiary ma podstawa? Mam wąskie biurko i muszę wiedzieć, czy się zmieści.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.88,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0135",
+      "created_at": "2026-11-11T08:31:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SWT-LAN-03",
+        "title": "Sweter wełniany Lanova",
+        "department": "odziez"
+      },
+      "body": "Po dwóch tygodniach noszenia na rękawie powstała dziura w splocie.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.88,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0139",
+      "created_at": "2026-11-12T07:27:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SMW-PLS-11",
+        "title": "Smartwatch Pulsar S3",
+        "department": "elektronika"
+      },
+      "body": "Jaki jest czas pracy przy cały czas włączonym pomiarze pulsu?",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0141",
+      "created_at": "2026-11-13T18:37:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "PWB-VOL-10",
+        "title": "Powerbank Volta 20000",
+        "department": "elektronika"
+      },
+      "body": "Ile wynosi rzeczywista pojemność po przeliczeniu na 5 V? 20000 mAh to pojemność ogniw.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.87,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0145",
+      "created_at": "2026-11-15T11:45:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SLU-AUR-07",
+        "title": "Słuchawki bezprzewodowe Aurio X2",
+        "department": "elektronika"
+      },
+      "body": "Po dwóch tygodniach prawa słuchawka przestała się ładować w etui.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0148",
+      "created_at": "2026-11-15T17:58:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "PWB-VOL-10",
+        "title": "Powerbank Volta 20000",
+        "department": "elektronika"
+      },
+      "body": "Powerbank ładuje telefon tylko do 60 procent i się wyłącza.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0150",
+      "created_at": "2026-11-16T08:14:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "LAD-PWC-08",
+        "title": "Ładowarka GaN 65W PowerCube",
+        "department": "elektronika"
+      },
+      "body": "Czy ta ładowarka obsługuje Power Delivery 3.0? Chcę ładować laptopa, który wymaga 65 W.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0151",
+      "created_at": "2026-11-16T14:17:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "LAD-PWC-08",
+        "title": "Ładowarka GaN 65W PowerCube",
+        "department": "elektronika"
+      },
+      "body": "Ile wynosi moc na jednym porcie, gdy oba są zajęte? W opisie jest tylko 65 W łącznie.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0152",
+      "created_at": "2026-11-16T14:58:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "BUT-VRT-04",
+        "title": "Buty trekkingowe Vertex",
+        "department": "odziez"
+      },
+      "body": "Zamówiłem 44 i cholewka ciśnie mnie w kostce, choć długość jest dobra. Czy jest wersja szersza?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.89,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0153",
+      "created_at": "2026-11-16T20:45:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "KRT-NORD-01",
+        "title": "Kurtka męska Nordica",
+        "department": "odziez"
+      },
+      "body": "Po trzech tygodniach noszenia zamek zaczął się zacinać w dolnej części.",
+      "state": "CLOSED",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.94,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0161",
+      "created_at": "2026-11-20T10:25:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "KRT-NORD-01",
+        "title": "Kurtka męska Nordica",
+        "department": "odziez"
+      },
+      "body": "W opisie nie ma całkowitej długości kurtki. Ile centymetrów ma rozmiar L od karku do dołu?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.89,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0163",
+      "created_at": "2026-11-20T17:02:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SUK-MIL-05",
+        "title": "Sukienka Mila",
+        "department": "odziez"
+      },
+      "body": "Po praniu materiał się pogniótł i nie daje się wyprasować, mimo zaleceń z metki.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.84,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0167",
+      "created_at": "2026-11-21T08:21:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "LMP-LUM-12",
+        "title": "Lampka biurkowa Lumen Arc",
+        "department": "elektronika"
+      },
+      "body": "Czy lampka pamięta ostatnie ustawienie po wyłączeniu?",
+      "state": "CLOSED",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.9,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0181",
+      "created_at": "2026-11-24T18:10:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SPD-RIV-02",
+        "title": "Jeansy Rivet Slim",
+        "department": "odziez"
+      },
+      "body": "W opisie jest tylko rozmiar 32. Ile to centymetrów w pasie i jaka jest wewnętrzna długość nogawki?",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0184",
+      "created_at": "2026-11-25T14:16:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "BUT-VRT-04",
+        "title": "Buty trekkingowe Vertex",
+        "department": "odziez"
+      },
+      "body": "Po miesiącu chodzenia podeszwa zaczęła się odklejać przy czubku.",
+      "state": "NEW",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.83,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0186",
+      "created_at": "2026-11-25T20:59:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "SPD-RIV-02",
+        "title": "Jeansy Rivet Slim",
+        "department": "odziez"
+      },
+      "body": "Możecie podać wymiary płaskie dla rozmiaru 36? Chcę je porównać z jeansami, które mam w domu.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0188",
+      "created_at": "2026-11-26T14:26:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "SUK-MIL-05",
+        "title": "Sukienka Mila",
+        "department": "odziez"
+      },
+      "body": "Jaka jest długość sukienki w rozmiarze M, mierzona od ramienia?",
+      "state": "NEW",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.95,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0195",
+      "created_at": "2026-11-29T20:00:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "PWB-VOL-10",
+        "title": "Powerbank Volta 20000",
+        "department": "elektronika"
+      },
+      "body": "Czy mogę wziąć ten powerbank do samolotu? Linia pyta o watogodziny, a tej liczby nie ma w opisie.",
+      "state": "NEW",
+      "classification": {
+        "category": "parametry",
+        "confidence": 0.93,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0196",
+      "created_at": "2026-11-29T20:14:00.000Z",
+      "channel_code": "EMAIL",
+      "offer": {
+        "sku": "SWT-LAN-03",
+        "title": "Sweter wełniany Lanova",
+        "department": "odziez"
+      },
+      "body": "Sweter zbiegł się o dwa rozmiary po praniu zgodnie z metką. Zgłaszam reklamację.",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.85,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0199",
+      "created_at": "2026-11-30T10:26:00.000Z",
+      "channel_code": "SHOP",
+      "offer": {
+        "sku": "PWB-VOL-10",
+        "title": "Powerbank Volta 20000",
+        "department": "elektronika"
+      },
+      "body": "Obudowa się wybrzuszyła. Czy można to bezpiecznie odesłać?",
+      "state": "IN_PROGRESS",
+      "classification": {
+        "category": "jakosc_reklamacja",
+        "confidence": 0.85,
+        "model_revision": "demo-precomputed-1"
+      }
+    },
+    {
+      "message_id": "MSG-2026-0203",
+      "created_at": "2026-11-30T20:08:00.000Z",
+      "channel_code": "MARKETPLACE",
+      "offer": {
+        "sku": "BUT-VRT-04",
+        "title": "Buty trekkingowe Vertex",
+        "department": "odziez"
+      },
+      "body": "Ile centymetrów ma wkładka w rozmiarze 42? W opisie nie ma żadnych wymiarów.",
+      "state": "NEW",
+      "classification": {
+        "category": "rozmiar",
+        "confidence": 0.92,
+        "model_revision": "demo-precomputed-1"
+      }
+    }
+  ]
+}

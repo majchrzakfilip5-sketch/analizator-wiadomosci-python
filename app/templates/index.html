@@ -1,0 +1,165 @@
+{% macro messages_word(n) %}{{ n }} {{ plural(n, "wiadomość", "wiadomości", "wiadomości") }}{% endmacro %}
+{% macro complaints_word(n) %}{{ n }} {{ plural(n, "reklamacja", "reklamacje", "reklamacji") }}{% endmacro %}
+{% macro star() %}<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2.5c.9 5.6 2.9 7.6 8.5 8.5-5.6.9-7.6 2.9-8.5 8.5C9.100 13.900 7.100 11.900 1.500 11 7.100 10.100 9.100 8.100 10 2.500zM19 14.500c.4 2.600 1.400 3.600 4 4-2.600.4-3.600 1.400-4 4-.4-2.600-1.400-3.600-4-4 2.600-.4 3.600-1.400 4-4z"/></svg>{% endmacro %}
+{% macro ai_tag(label="AI") %}<span class="ai">{{ star() }}{{ label }}</span>{% endmacro %}
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analizator wiadomości od klientów</title>
+  <meta name="description" content="AI czyta wiadomości od klientów sklepu i mówi, co poprawić w produktach.">
+  <link rel="icon" href="/static/icon.svg?v=4" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="hero"><div class="hero__in">
+    <div class="hero__text">
+    <h1>AI czyta wiadomości od klientów i&nbsp;mówi, <em>co poprawić w&nbsp;produktach</em></h1>
+    <p>Poniżej są produkty przykładowego sklepu. Przy każdym widzisz, dlaczego klienci piszą i&nbsp;co zmienić, żeby pytań i&nbsp;reklamacji było mniej.</p>
+    <a class="hero__jump" href="#dodaj">Dodaj własną wiadomość</a>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="offer">
+        <div class="offer__head">
+          <svg class="offer__photo" viewBox="0 0 48 48"><path d="M18 8h12l3 3 7 5 3 22h-6l-2-13v16H13V25l-2 13H5l3-22 7-5z" fill="#5b6b7d"/><path d="M18 8c0 4 2.500 6 6 6s6-2 6-6l-2-1h-8z" fill="#3f4c5b"/><path d="M24 14v27M16 31h5M27 31h5" stroke="#e4e9ee" stroke-width="1.500" fill="none"/></svg>
+          <div>
+            <strong>Kurtka męska Nordica</strong>
+            <span>329,00 zł</span>
+          </div>
+        </div>
+        <p class="offer__title">Pytania kupujących (3)</p>
+        <ul>
+          <li><span><b>Adam K.</b> 28 listopada</span>Zamówiłem M i&nbsp;rękawy są za krótkie. L&nbsp;ma dłuższe?</li>
+          <li><span><b>Marek W.</b> 29 listopada</span>Jaką długość ma rozmiar L? Nie ma jej w&nbsp;opisie.</li>
+          <li><span><b>Piotr S.</b> 30 listopada</span>Mam 186 cm wzrostu. Brać L czy XL?</li>
+        </ul>
+      </div>
+      <div class="scene__ai">
+        <span>{{ star() }}Rada AI</span>
+        <strong>Dodaj długości do tabeli rozmiarów</strong>
+      </div>
+    </div>
+  </div></header>
+
+  <main class="layout">
+    <section class="list" aria-labelledby="lista">
+      <h2 id="lista" class="sr-only">Produkty</h2>
+      <p class="legend"><span class="legend__complaint">Reklamacje</span> <span class="legend__question">Pytania</span></p>
+      <div class="list__head" aria-hidden="true">
+        <span class="list__product">Produkt</span>
+        <span>Dlaczego klienci piszą</span>
+        <span>Co poprawić {{ ai_tag("Rada AI") }}</span>
+      </div>
+
+      <div data-region="produkty">
+        {% for item in reports %}
+        <article class="product{{ ' product--updated' if result and item.product.id == product_id }}" id="p-{{ item.product.id }}">
+          <div class="product__who">
+            <h3>{{ item.product.name }}</h3>
+            <p>{{ messages_word(item.total) }}, <br>w tym {{ complaints_word(item.complaints) }}</p>
+          </div>
+
+          <ul class="reasons">
+            {% for bar in item.bars %}
+            <li class="reason{{ ' reason--main' if bar.is_main }}{{ ' reason--complaint' if bar.is_complaint }}">
+              <span class="reason__label">{{ bar.label }}</span>
+              <span class="reason__track"><span style="width: {{ bar.width|round(1) }}%"></span></span>
+              <span class="reason__count">{{ bar.count }}</span>
+            </li>
+            {% endfor %}
+          </ul>
+
+          <div class="product__fix">
+            <p class="product__fix-label">Co poprawić {{ ai_tag("Rada AI") }}</p>
+            {% if item.changed %}<span class="tag">Nowa rada</span>{% endif %}
+            <h4>{{ item.advice.headline }}</h4>
+            <p>{{ item.advice.text }}</p>
+          </div>
+
+          <details id="d-{{ item.product.id }}">
+            <summary>Pokaż wiadomości</summary>
+            <div class="more">
+              <ul>
+                {% for message in item.messages|reverse %}
+                <li>
+                  <span class="more__cause">{{ cause_labels[message.cause] }}{{ ", dodana przez Ciebie" if message.added }}</span>
+                  {{ message.text }}
+                </li>
+                {% endfor %}
+              </ul>
+            </div>
+          </details>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <aside class="panel" id="dodaj" aria-labelledby="dodaj-tytul">
+      <h2 id="dodaj-tytul">Dodaj wiadomość od klienta</h2>
+      <p class="panel__intro">{{ ai_tag() }} przeczyta ją i&nbsp;napisze, dlaczego klient pisze i&nbsp;co poprawić.</p>
+      <form id="form" method="post" action="/#dodaj">
+        <input type="hidden" name="stan" value="{{ state }}" data-region="stan">
+
+        <label class="field">
+          <span>Produkt</span>
+          <select name="produkt">
+            {% for item in reports %}
+            <option value="{{ item.product.id }}" data-examples="{{ examples[item.product.id]|tojson|forceescape }}"{{ ' selected' if item.product.id == product_id }}>{{ item.product.name }}</option>
+            {% endfor %}
+          </select>
+        </label>
+
+        <div class="field">
+          <span class="field__row">
+            <label for="tekst">Treść</label>
+            <button type="button" class="link" id="example" hidden>Wstaw przykład</button>
+          </span>
+          <textarea id="tekst" name="tekst" rows="4" required minlength="{{ min_text }}" maxlength="{{ max_text }}" placeholder="Co napisał klient?">{{ text }}</textarea>
+        </div>
+
+        <button class="submit" name="akcja" value="analizuj">{{ star() }}<span>Analizuj z&nbsp;AI</span></button>
+        <div data-region="blad" role="alert">{% if error %}<p class="error">{{ error }}</p>{% endif %}</div>
+      </form>
+
+      <div data-region="wynik" aria-live="polite">
+        {% if result %}
+        <div class="answer">
+          <p class="answer__by">{{ ai_tag("Odpowiedź AI") }}</p>
+          {% if result.confident %}
+          <p class="answer__label">Klient pisze, bo:</p>
+          <h3>{{ result.label }}</h3>
+          <p>{{ result.reason }}</p>
+          <p class="answer__label">Co poprawić:</p>
+          <p>{{ result.tip }}</p>
+          {% else %}
+          <h3>Za mało informacji</h3>
+          <p>{{ result.reason }}</p>
+          <p class="answer__label">O co dopytać klienta:</p>
+          <p>{{ result.tip }}</p>
+          {% endif %}
+
+          {% if result.previous_label %}
+          <p class="answer__effect answer__effect--changed">To teraz najczęstszy powód przy tym produkcie. AI napisało nową radę. <a href="#p-{{ product_id }}">Zobacz na liście</a></p>
+          {% elif result.needed %}
+          <p class="answer__effect">Jeszcze {{ messages_word(result.needed) }} tego typu i zmieni się rada dla produktu.</p>
+          {% endif %}
+        </div>
+        {% endif %}
+        {% if added %}<button class="link" form="form" name="akcja" value="reset" formnovalidate>Usuń dodane wiadomości</button>{% endif %}
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <span>Projekt demonstracyjny, dane fikcyjne. Filip Majchrzak</span>
+    <span>Model AI: {{ model_label }}</span>
+    <span class="footer__links">
+      <a class="footer__code" href="{{ github_url }}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>Kod</a>
+      <a href="tel:+48788524622">+48 788 524 622</a>
+      <a href="mailto:majchrzakfilip5@gmail.com">majchrzakfilip5@gmail.com</a>
+    </span>
+  </footer>
+</body>
+</html>

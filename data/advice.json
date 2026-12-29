@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-29",
+  "model": "gpt-6-luna",
+  "products": {
+    "KRT-NORD-01": {
+      "cause": "rozmiar",
+      "headline": "Uzupełnij tabelę wymiarów kurtki",
+      "text": "Klienci nie znają długości rękawów ani całej kurtki i nie wiedzą, jak rozmiary różnią się szerokością. Dodaj te wymiary dla każdego rozmiaru oraz wyjaśnij różnice między nimi."
+    },
+    "SPD-RIV-02": {
+      "cause": "rozmiar",
+      "headline": "Sprawdź numerację i podaj wymiary",
+      "text": "Klienci zgłaszają, że rozmiar 32 leży jak 30, a w opisie brakuje wymiarów. Sprawdź rzeczywiste wymiary pasów i nogawek oraz dodaj pomiary dla każdego rozmiaru."
+    },
+    "SWT-LAN-03": {
+      "cause": "jakosc_reklamacja",
+      "headline": "Sprawdź jakość swetra",
+      "text": "Klienci zgłaszają intensywne mechacenie, dziurę w splocie i skurczenie po praniu zgodnie z metką. Sprawdź trwałość splotu, odporność na mechacenie oraz poprawność instrukcji prania."
+    },
+    "BUT-VRT-04": {
+      "cause": "rozmiar",
+      "headline": "Uzupełnij tabelę rozmiarów",
+      "text": "Klienci nie wiedzą, jaki rozmiar wybrać, brakuje też wymiarów wkładki i informacji o szerokości cholewki. Dodaj długości wkładek oraz sprawdź i opisz dopasowanie w kostce i dostępne szerokości."
+    },
+    "SUK-MIL-05": {
+      "cause": "rozmiar",
+      "headline": "Uzupełnij opis o wymiary",
+      "text": "Klientki nie wiedzą, jak długość sukienki wypada na sylwetce ani jaki rozmiar ma modelka. Podaj długość dla każdego rozmiaru oraz wzrost i rozmiar modelki ze zdjęć."
+    },
+    "KSZ-OXF-06": {
+      "cause": "rozmiar",
+      "headline": "Uzupełnij tabelę wymiarów koszuli",
+      "text": "Klienci nie wiedzą, czy koszula kurczy się po praniu, jaki ma krój ani jakie są jej wymiary. Dodaj do opisu wymiary płaskie każdego rozmiaru, informację o kroju i sprawdź kurczliwość materiału."
+    },
+    "SLU-AUR-07": {
+      "cause": "uszkodzenie_transport",
+      "headline": "Zabezpiecz etui przed transportem",
+      "text": "Klienci zgłaszają pęknięte lub zgniecione etui i uszkodzone pudełka po dostawie. Zrezygnuj z koperty bąbelkowej, dodaj wypełnienie i sprawdź, czy opakowanie chroni zawias oraz etui."
+    },
+    "LAD-PWC-08": {
+      "cause": "parametry",
+      "headline": "Uzupełnij opis ładowarki",
+      "text": "Klienci nie wiedzą, z jakimi laptopami działa ładowarka, czy obsługuje Power Delivery 3.0 ani jak dzieli moc między porty. Podaj potwierdzone modele, obsługiwane standardy i moc każdego portu przy jednoczesnym użyciu."
+    },
+    "MON-VIS-09": {
+      "cause": "uszkodzenie_transport",
+      "headline": "Popraw zabezpieczenie monitora w transporcie",
+      "text": "Klienci zgłaszają porysowane lub pęknięte ekrany i wgniecioną obudowę po uszkodzeniu pudełka. Dodaj narożniki ochronne i zewnętrzny karton, a następnie sprawdź, czy opakowanie chroni monitor przy uderzeniach."
+    },
+    "PWB-VOL-10": {
+      "cause": "parametry",
+      "headline": "Uzupełnij opis o parametry powerbanku",
+      "text": "Klienci nie znajdują mocy wyjściowej USB-C, pojemności przy 5 V ani wartości watogodzin potrzebnej przy pytaniu o lot samolotem. Podaj te dane w opisie produktu."
+    },
+    "SMW-PLS-11": {
+      "cause": "parametry",
+      "headline": "Uzupełnij opis o szczegóły działania",
+      "text": "Klienci nie wiedzą, czy zegarek obsługuje Androida 12, pokazuje treść wiadomości i jak długo działa przy ciągłym pomiarze pulsu. Uzupełnij opis o te informacje, sprawdzając je dla tego modelu."
+    },
+    "LMP-LUM-12": {
+      "cause": "parametry",
+      "headline": "Uzupełnij opis lampki",
+      "text": "Klienci nie znają temperatury barwowej trybów, wymiarów podstawy ani tego, czy lampka pamięta ustawienie. Dodaj te informacje do opisu produktu."
+    }
+  }
+}

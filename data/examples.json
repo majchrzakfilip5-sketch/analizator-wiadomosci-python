@@ -1,0 +1,50 @@
+{
+  "KRT-NORD-01": [
+    "Kurtka przemokła po dwudziestu minutach deszczu, a w opisie jest informacja o wodoodporności.",
+    "Po miesiącu noszenia pękł główny zamek i kurtki nie da się zapiąć. Proszę o naprawę albo wymianę."
+  ],
+  "SLU-AUR-07": [
+    "Prawa słuchawka trzeszczy przy każdej rozmowie, a używam ich dopiero od tygodnia.",
+    "Bateria trzyma godzinę zamiast obiecanych ośmiu. Chcę zgłosić reklamację."
+  ],
+  "LAD-PWC-08": [
+    "Ładowarka przestała działać po trzech dniach, nic się nie ładuje. Proszę o wymianę.",
+    "Po tygodniu używania obudowa pękła przy wtyku. Chcę zwrotu pieniędzy."
+  ],
+  "SWT-LAN-03": [
+    "Mam 170 cm wzrostu i noszę M. Czy rękawy w tym swetrze nie będą za krótkie?",
+    "Sweter w rozmiarze L jest za szeroki w ramionach. Czy M ma węższy krój?"
+  ],
+  "BUT-VRT-04": [
+    "Podeszwa pękła na pół po drugiej wycieczce. Chcę zgłosić reklamację.",
+    "Po tygodniu chodzenia puściły szwy z boku lewego buta."
+  ],
+  "MON-VIS-09": [
+    "Czy ten monitor można powiesić na ścianie na uchwycie VESA?",
+    "Czy monitor ma wbudowane głośniki i wyjście na słuchawki?"
+  ],
+  "SPD-RIV-02": [
+    "Jeansy zafarbowały kanapę przy pierwszym założeniu. Chcę je zwrócić.",
+    "Po dwóch tygodniach zepsuł się zamek w rozporku."
+  ],
+  "SUK-MIL-05": [
+    "Po pierwszym praniu sukienka straciła kolor. Prałam zgodnie z metką.",
+    "Rozpruł się szew pod pachą, a sukienkę miałam na sobie raz."
+  ],
+  "KSZ-OXF-06": [
+    "Gdzie jest moja koszula? Zamówiłem ją tydzień temu i nie mam numeru przesyłki.",
+    "Kurier miał być wczoraj i nikt nie przyjechał. Kiedy dostanę paczkę?"
+  ],
+  "PWB-VOL-10": [
+    "Powerbank po miesiącu przestał się ładować. Proszę o wymianę.",
+    "Powerbank nagrzewa się tak, że nie da się go trzymać. Chcę zgłosić reklamację."
+  ],
+  "SMW-PLS-11": [
+    "Bateria zegarka po miesiącu trzyma tylko pół dnia. Chcę go reklamować.",
+    "Ekran zegarka sam się zapala i gaśnie, reset nie pomaga."
+  ],
+  "LMP-LUM-12": [
+    "Lampka przyszła z pękniętym kloszem, karton był zgnieciony.",
+    "W paczce była rozbita lampka i nie było żadnego zabezpieczenia."
+  ]
+}
